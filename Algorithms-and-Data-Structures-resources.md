@@ -1,10 +1,10 @@
 > 1. **Trees**
 > https://leetcode.com/discuss/general-discussion/937307/iterative-recursive-dfs-bfs-tree-traversal-inorder-preorder-postorder-levelorder
 
-> 2. **Binary Search**
-> https://www.youtube.com/watch?v=Do95Apr9Ldc&t=7614s
+> > 2. **Binary Search**
+> > https://www.youtube.com/watch?v=Do95Apr9Ldc&t=7614s
 
-> https://leetcode.com/discuss/general-discussion/691825/binary-search-for-beginners-problems-patterns-sample-solutions
+> > https://leetcode.com/discuss/general-discussion/691825/binary-search-for-beginners-problems-patterns-sample-solutions
 
 > 3. **Graph Problems**
 > https://leetcode.com/discuss/general-discussion/655708/graph-for-beginners-problems-pattern-sample-solutions/562734
