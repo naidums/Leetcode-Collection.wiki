@@ -21,3 +21,6 @@ https://www.issacc.com/2sum-3sum-4sum-xsum/
 **Sliding Window**
 https://leetcode.com/discuss/general-discussion/475924/my-experience-and-notes-for-learning-dp
 
+**Important links from leetcode**
+https://leetcode.com/discuss/general-discussion/665604/Important-and-Useful-links-from-all-over-the-LeetCode
+
