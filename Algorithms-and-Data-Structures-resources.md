@@ -3,6 +3,7 @@
 
 > 2. **Binary Search**
 > https://www.youtube.com/watch?v=Do95Apr9Ldc&t=7614s
+
 > https://leetcode.com/discuss/general-discussion/691825/binary-search-for-beginners-problems-patterns-sample-solutions
 
 > 3. **Graph Problems**
